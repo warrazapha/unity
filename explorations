@@ -2,7 +2,7 @@ What Unity Makes Available
 Explorations Following Primal Bounding
 Warren Jones
 December 12, 2026
-Revised working draft
+Consolidated reviewed working draft
 Abstract
 On November 24, 2026, I published an account of primal bounding in which distinction constitutes the foundational relationship through which mathematical determination becomes possible. The present paper explores some of the consequences of that account.
 
@@ -368,10 +368,6 @@ The universal ring constructions discussed here were developed following the enc
 
 Whether the constitution of the namable warrants freedom from additional identification remains unresolved.
 12. The Two Roles of Zero
-A complementary conditional argument concerns cancellation itself. Suppose Combination is commutative, $F$ is involutive and respects Combination on the relevant pairs, and zero is already the unique fixed point of $F$. Then
-F(a\oplus F(a))=F(a)\oplus a=a\oplus F(a).
-Consequently $a\oplus F(a)=0$. This characterizes cancellation under the stated assumptions; it does not independently constitute zero from primal bounding.
-
 In ordinary arithmetic, zero participates in at least two distinguishable operational relationships.
 
 It is the result of opposition cancellation:
@@ -539,8 +535,10 @@ However, such a prohibition need not be independently introduced if it already f
 
 Whether that persistence necessarily follows from primal unity remains a foundational question. Nevertheless, its consequences can be investigated independently.
 12.5. Absorption Without Distributivity
-Suppose zero is the unique opposition-invariant determination and Contact remains compatible with opposition when zero participates.
-
+Suppose the following conditions hold:
+- (H1) Contact is defined on both sides whenever zero participates.
+- (H2) The opposition flip is compatible with Contact on both sides, including products involving zero: $F(a\cdot0)=a\cdot F(0)$ and $F(0\cdot a)=F(0)\cdot a$.
+- (H3) Zero is the unique fixed point of the flip: $F(0)=0$ and $K={0}$.
 Then
 \begin{aligned}
 F(a\cdot0)
@@ -624,7 +622,17 @@ This is stronger than merely demonstrating that an absorbing zero can be consist
 It establishes that absorption is forced within the specified class of extensions.
 
 This does not yet establish that the extension necessarily obtains within the reconstruction. Mathematical admissibility and uniqueness must still be distinguished from foundational availability.
-12.7. Availability and Structural Restriction
+12.7. Cancellation Through Opposition Invariance
+A complementary conditional argument concerns cancellation itself. Suppose Combination is defined on each opposed pair in both orders and is commutative on those pairs. Suppose also that $F$ is involutive, respects Combination on those pairs, and has zero as its unique fixed point.
+
+Then
+F(a\oplus F(a))=F(a)\oplus a=a\oplus F(a).
+The result is therefore fixed by opposition. By uniqueness,
+a\oplus F(a)=0.
+Together with Section 12.5, this shows how the two roles of zero can be characterized through unique opposition invariance and the respective compatibility conditions, without requiring distributivity between Contact and Combination.
+
+This argument presupposes zero as the unique fixed point and the availability of the relevant Combination. It does not independently constitute zero from primal bounding or establish its additive identity role.
+12.8. Availability and Structural Restriction
 The remaining question is consequently not what result Contact with zero should produce.
 
 It is whether there is a reason to exclude zero from participation in Contact.
@@ -1284,7 +1292,9 @@ The absorbing relationship of zero can be established under suitable local distr
 
 More significantly, it can also be established independently of distributivity through the unique opposition invariance of zero and the compatibility of Contact with opposition.
 
-Under these conditions, the extension of Contact to zero exists and is unique, although the foundational necessity of that extension remains under investigation.
+Existence of the compatible Contact extension is established by explicit construction; uniqueness among total extensions satisfying the stated conditions is the substantive additional result. Its foundational necessity remains under investigation.
+
+Under the separate assumptions of Section 12.7, opposition cancellation is likewise characterized by unique opposition invariance, without distributivity.
 
 This finding also raises a more general methodological consideration.
 
