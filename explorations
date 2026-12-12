@@ -1,8 +1,14 @@
-### Abstract
-
+What Unity Makes Available
+Explorations Following Primal Bounding
+Warren Jones
+December 12, 2026
+Revised working draft
+Abstract
 On November 24, 2026, I published an account of primal bounding in which distinction constitutes the foundational relationship through which mathematical determination becomes possible. The present paper explores some of the consequences of that account.
 
 Beginning with the constitution of primal unity, I investigate the separability of magnitude, valence, Contact and Combination; the availability of mathematical structure prior to addition; the possibility of orientational expansion without magnitude expansion; and the constitution of zero through opposition cancellation.
+
+The continuing investigation also examines prime-exponent correspondence, transformational representations, the mutual constraints of distinguishable channels, and the constitution of mathematical possibility. It articulates methodological commitments to economy, correction and retention.
 
 The investigation also establishes conditional circumstances under which the absorbing relationship of zero follows from opposition invariance without requiring distributivity. The existence and uniqueness of a compatible extension of Contact to zero raises a further question concerning the distinction between mathematical admissibility and foundational availability.
 
@@ -11,11 +17,7 @@ These investigations have encountered interesting correspondences with establish
 The chain of cyclic Contact structures was investigated before I encountered the field with one element. The cyclotomic quotients were developed afterwards and are presented as informed by that encounter.
 
 The purpose is not to claim equivalence between these structures and the proposed foundations, nor to present a completed reconstruction of arithmetic. Rather, it is to examine what becomes mathematically available to investigation when unity is understood as the determination of a constituted whole rather than merely the first member of a numerical sequence.
-
----
-
-## 1. A Change in Perspective
-
+1. A Change in Perspective
 When I came to understand the relationship between primal bounding and second bounding, the experience was something like a gestalt switch.
 
 The constituent distinctions had not changed. What changed was my understanding of what those distinctions constituted.
@@ -23,11 +25,7 @@ The constituent distinctions had not changed. What changed was my understanding 
 I had been investigating the possibility of a first distinction and what might necessarily follow from its obtaining. The difficulty was not simply how to distinguish one thing from another, but how to understand the obtaining of distinction without presupposing the mathematical relationships I was attempting to investigate.
 
 Primal bounding, represented by
-
-\[
 \{\},
-\]
-
 is primal distinction.
 
 It is not an independently available act through which distinction subsequently obtains. Its obtaining is the obtaining of the first distinction.
@@ -37,26 +35,14 @@ Primal bounding establishes the limit designated by the unnamable without determ
 Primal bounding itself, however, is namable.
 
 Second bounding, represented by
-
-\[
 (),
-\]
-
 encompasses the entire namable, including primal bounding and whatever remains unnamed within the namable.
 
 Their relationship is represented by
-
-\[
 (\{\})
-\]
-
 or, more descriptively,
-
-\[
 (\{\text{unnamable}\}\text{namable}).
-\]
-
-The descriptive notation must not be mistaken for an enumeration of contents. The word *unnamable* designates a limit of naming, not a distinguished member beyond that limit.
+The descriptive notation must not be mistaken for an enumeration of contents. The word unnamable designates a limit of naming, not a distinguished member beyond that limit.
 
 The unnamable participates only indirectly, through its bounding. It is primal bounding itself that is encompassed within second bounding.
 
@@ -66,14 +52,12 @@ This was the change in perspective: I was no longer attempting to understand how
 
 Neither bounding was an independently available numerical operand. Their relationship constituted the whole that would admit the first numerical determination.
 
-I designated this constitution *primal unity*.
+I designated this constitution primal unity.
 
 Primal bounding and primal unity are pre-number mathematical structures. They are not pre-mathematical.
 
 Much of the work that followed has consisted of investigating what becomes available once unity is understood in this way.
-
-## 2. Unity Is Not an Impoverished Beginning
-
+2. Unity Is Not an Impoverished Beginning
 One difficulty in reconstructing arithmetic is the temptation to imagine that its foundations must consist of an extremely small collection of mathematical objects.
 
 Beginning with one, we might suppose that we possess only one thing and must subsequently find a means of generating everything else.
@@ -99,9 +83,7 @@ Magnitude 1 need not describe an impoverished mathematical universe. It describe
 This does not mean that every mathematical structure is contained within the numerical magnitude 1, nor that every mathematical determination must be operationally generated from 1.
 
 The constitution of the whole, its first numerical determination and the availability of subsequent mathematical relationships must remain distinguishable.
-
-## 3. Separating Familiar Mathematical Relationships
-
+3. Separating Familiar Mathematical Relationships
 One of the methods employed throughout this investigation has been to abstract familiar mathematical structures in order to interrogate them.
 
 Abstraction is often understood as a means of generalization. But it can also be employed to distinguish relationships that have become difficult to see because they are ordinarily presented together.
@@ -114,11 +96,11 @@ These are useful instructional and mathematical relationships. But they need not
 
 I have therefore employed three terms to distinguish relationships ordinarily expressed through familiar arithmetic operations:
 
-**Contact:** the composition or scaling of magnitudes.
+Contact: the composition or scaling of magnitudes.
 
-**Combination:** the constitution of a result through the participation of mathematical determinations.
+Combination: the constitution of a result through the participation of mathematical determinations.
 
-**Valence:** the orientational expression of magnitude.
+Valence: the orientational expression of magnitude.
 
 These terms are not intended merely as replacements for established mathematical vocabulary. Their purpose is to permit the investigation of relationships that conventional vocabulary may encourage us to treat as inseparable.
 
@@ -127,11 +109,7 @@ For example, multiplication by a nonintegral magnitude is not adequately charact
 Similarly, the magnitude of a product and its resulting sign can be investigated through distinguishable compositional relationships.
 
 In ordinary real arithmetic,
-
-\[
 |ab|=|a||b|.
-\]
-
 The resulting magnitude is independent of the signs of the participants.
 
 Their signs nevertheless participate in determining the resulting orientation.
@@ -139,28 +117,18 @@ Their signs nevertheless participate in determining the resulting orientation.
 This suggests that what is conventionally presented as one operation may admit investigation through distinguishable structural channels.
 
 Such separability is not universal across every mathematical structure. Its scope is itself a subject of investigation.
-
-## 4. Primal Power
-
+4. Primal Power
 The constitution of primal unity also suggested a relationship to what mathematics ordinarily describes through powers.
 
 Consider the nested expression
-
-\[
 2^5=2(2(2(2(2)))).
-\]
-
 This representation makes visible a constitutive nesting ordinarily compressed into exponential notation.
 
 The relationship
-
-\[
 (\{\})
-\]
-
 also exhibits nesting, although neither bound is an independently available numerical operand.
 
-I have designated this foundational relationship *primal power*.
+I have designated this foundational relationship primal power.
 
 Power, in this usage, names the constitutive relationship rather than an additional operation introduced between the bounds.
 
@@ -173,19 +141,13 @@ Nor does it establish that conventional exponentiation and nested multiplication
 Nevertheless, it raises an interesting question: whether the familiar hierarchy of mathematical operations reflects, at least in part, distinguishable degrees of mathematical constitution.
 
 This possibility remains open.
-
-## 5. Magnitude and Opposed Unity
-
+5. Magnitude and Opposed Unity
 A further question concerned whether the first numerical magnitude could be understood independently of its orientational expression.
 
 The account developed through the investigation is that positive and negative unity obtain in an inseparable logical relationship.
 
 They are distinguishable, but neither is sequentially generated from the other.
-
-\[
 +1,\qquad -1.
-\]
-
 Their magnitudes are identical. Their valences are opposed.
 
 The unsigned designation 1 may therefore refer to their common magnitude without constituting a third independently available numerical entity.
@@ -203,19 +165,16 @@ An important consideration arising from this account is that valence is not subs
 The opposed expressions belong to the constitution of the numerical determination.
 
 This consideration will become particularly important when we examine the persistence of opposition and the absorbing relationship of zero.
-
-## 6. Contact Before Combination
-
+6. Contact Before Combination
 Contact over the two opposed expressions of unity constitutes a closed mathematical structure.
+Contact	+1	−1
++1	+1	−1
+−1	−1	+1
 
-| Contact | +1 | −1 |
-|---|---:|---:|
-| +1 | +1 | −1 |
-| −1 | −1 | +1 |
 
 Positive unity constitutes the Contact identity. Negative unity constitutes an involutive reversal.
 
-The resulting structure is isomorphic to the cyclic group \(C_2\).
+The resulting structure is isomorphic to the cyclic group $C_2$.
 
 Neither zero nor Combination is required for this structure.
 
@@ -226,48 +185,31 @@ However, Contact over these two determinations is non-expansive. It produces nei
 This initially appeared to be a limitation.
 
 Subsequent investigation suggested that it was necessary to distinguish three questions:
-
 - Is an operation available?
 - Are further determinations available?
 - Can the operation generate those determinations from its presently available participants?
-
 An operation may be available without being generative over a particular collection of determinations.
 
 Its closure over that collection does not establish that its possible mathematical structure is exhausted.
-
-## 7. Expansion Without an Increase in Magnitude
-
-Consider a determination \(i\) satisfying
-
-\[
+7. Expansion Without an Increase in Magnitude
+Consider a determination $i$ satisfying
 i\cdot i=-1.
-\]
-
 If such a determination becomes available, together with its opposition, the original Contact structure admits expansion:
-
-\[
 \{+1,-1,+i,-i\}.
-\]
-
 The resulting Contact relationships are
+Contact	+1	−1	+i	−i
++1	+1	−1	+i	−i
+−1	−1	+1	−i	+i
++i	+i	−i	−1	+1
+−i	−i	+i	+1	−1
 
-| Contact | +1 | −1 | +i | −i |
-|---|---:|---:|---:|---:|
-| +1 | +1 | −1 | +i | −i |
-| −1 | −1 | +1 | −i | +i |
-| +i | +i | −i | −1 | +1 |
-| −i | −i | +i | +1 | −1 |
 
-Under an identity and an involutive flip compatible with Contact on both sides, the existence of \(i\) satisfying the stated relationship is sufficient to determine this table.
+Under an identity and an involutive flip compatible with Contact on both sides, the existence of $i$ satisfying the stated relationship is sufficient to determine this table.
 
-The four-element structure is isomorphic to \(C_4\).
+The four-element structure is isomorphic to $C_4$.
 
 In its ordinary complex representation, every participant possesses magnitude 1:
-
-\[
 |1|=|-1|=|i|=|-i|=1.
-\]
-
 Here magnitude is the ordinary complex absolute value, borrowed from that representation rather than independently derived from primal bounding.
 
 This is a particularly interesting result for the reconstruction.
@@ -277,11 +219,7 @@ Mathematical structure has expanded without an increase in numerical magnitude.
 Moreover, neither Combination nor zero is required to describe the Contact relationships of this expanded structure.
 
 The investigation can be extended conditionally through further roots:
-
-\[
 C_2\subset C_4\subset C_8\subset C_{16}\subset\cdots.
-\]
-
 Each finite structure admits an ordinary realization through roots of unity.
 
 This does not establish that the availability of these additional orientations necessarily follows from primal unity. Nor does the original two-element structure generate them through Contact alone.
@@ -289,51 +227,29 @@ This does not establish that the availability of these additional orientations n
 What it establishes is that the richness of a mathematical structure need not be measured through an increase in numerical magnitude.
 
 The distinction between numerical and orientational expansion may therefore be foundationally important.
-
-## 8. What Self-Contact Reveals
-
+8. What Self-Contact Reveals
 Another interesting relationship emerged through the investigation of opposition and self-Contact.
 
-Let \(F\) designate an involutive flip satisfying
-
-\[
+Let $F$ designate an involutive flip satisfying
 F(F(x))=x
-\]
-
 and
-
-\[
 F(a)\cdot b
 =
 F(a\cdot b)
 =
 a\cdot F(b).
-\]
-
 Then
-
-\[
 \begin{aligned}
 F(x)\cdot F(x)
 &=F(F(x\cdot x))\\
 &=x\cdot x.
 \end{aligned}
-\]
-
 Opposed determinations therefore produce identical self-Contact results.
 
 In ordinary arithmetic,
-
-\[
 (+1)^2=(-1)^2.
-\]
-
 Likewise,
-
-\[
 (+i)^2=(-i)^2.
-\]
-
 The distinction between opposed participants remains available, although their distinction is not expressed in the result of their self-Contact.
 
 This led to a broader methodological consideration.
@@ -344,11 +260,11 @@ A similar distinction arises when an operation is removed from a proof or a foun
 
 We should distinguish at least three forms of elimination:
 
-**Primitive elimination:** a relationship need not be independently stipulated as a primitive.
+Primitive elimination: a relationship need not be independently stipulated as a primitive.
 
-**Proof elimination:** a relationship or operation can be removed from a particular derivation.
+Proof elimination: a relationship or operation can be removed from a particular derivation.
 
-**Structural elimination:** the relationship itself need not obtain within the structure being described.
+Structural elimination: the relationship itself need not obtain within the structure being described.
 
 These are not equivalent achievements.
 
@@ -357,15 +273,9 @@ The elimination of a relationship from a presentation does not establish that th
 Throughout the investigation, it has become increasingly important to distinguish the economy of our descriptions from the economy of the structures being described.
 
 We should minimize assumptions, not legitimately established and retained mathematical determinations.
-
-## 9. Combination and the Constitution of Zero
-
+9. Combination and the Constitution of Zero
 Zero enters the reconstruction through the Combination of opposed unity:
-
-\[
 (+1)\oplus(-1)=0.
-\]
-
 Here, zero is not initially introduced as an independently available numerical determination with which the result is subsequently identified.
 
 It designates the determination constituted through opposition cancellation.
@@ -377,59 +287,29 @@ There is a distinction between an absence of participation and an absence of mag
 The Combination of opposed unity involves participation. Its result does not possess a nonzero magnitude.
 
 This gives us three distinguishable numerical determinations:
-
-\[
 \{-1,0,+1\}.
-\]
-
 An interesting mathematical consequence is that arithmetic modulo two cannot accommodate these distinctions, since it identifies positive and negative unity:
-
-\[
 +1\equiv-1\pmod 2.
-\]
-
 Arithmetic modulo three, however, retains all three.
 
 This introduces a difficulty that has occupied a substantial portion of the subsequent investigation.
-
-## 10. The Problem of the Fourth Determination
-
+10. The Problem of the Fourth Determination
 Consider the Combination
-
-\[
 (+1)\oplus(+1).
-\]
-
 Under ordinary additive group conditions, its result cannot be zero or positive unity without contradicting distinctions already established.
 
 If
-
-\[
 1\oplus1=0,
-\]
-
 then positive unity would be its own additive inverse, contradicting the distinction between positive and negative unity.
 
 If
-
-\[
 1\oplus1=1,
-\]
-
 additive cancellation would imply
-
-\[
 1=0.
-\]
-
 But those conditions do not exclude its identification with negative unity.
 
 In arithmetic modulo three,
-
-\[
 1+1=-1.
-\]
-
 This is mathematically coherent.
 
 Consequently, the availability of three distinguishable numerical determinations does not, by itself, establish the necessary availability of a fourth.
@@ -447,53 +327,23 @@ This has led me to reconsider the problem.
 Perhaps the question is not simply what permits the constitution of a fourth determination.
 
 Perhaps we should also investigate what warrants identifying the result of common-valence Combination with a determination already available.
-
-## 11. Freedom and Identification
-
+11. Freedom and Identification
 Established mathematics supplies an interesting way to investigate this question through universal constructions.
 
 Begin with the multiplicative structure
-
-\[
 C_2=\{1,s\},
-\]
-
 where
-
-\[
 s^2=1.
-\]
-
 Adjoining free ring structure and imposing opposition cancellation,
-
-\[
 1+s=0,
-\]
-
 produces the ring
-
-\[
 \mathbb Z[t]/(t^2-1,t+1).
-\]
-
 Since
-
-\[
 t^2-1=(t-1)(t+1),
-\]
-
 this ring is isomorphic to
-
-\[
 \mathbb Z.
-\]
-
 Periodic arithmetic can then be obtained through a further quotient, such as
-
-\[
 \mathbb Z/(3).
-\]
-
 The distinction is consequential.
 
 The universal construction retains the stipulated relationships without introducing an additional periodic identification.
@@ -517,23 +367,17 @@ Economy of elements is not necessarily economy of constitution.
 The universal ring constructions discussed here were developed following the encounter with the field with one element and were informed by it.
 
 Whether the constitution of the namable warrants freedom from additional identification remains unresolved.
-
-## 12. The Two Roles of Zero
+12. The Two Roles of Zero
+A complementary conditional argument concerns cancellation itself. Suppose Combination is commutative, $F$ is involutive and respects Combination on the relevant pairs, and zero is already the unique fixed point of $F$. Then
+F(a\oplus F(a))=F(a)\oplus a=a\oplus F(a).
+Consequently $a\oplus F(a)=0$. This characterizes cancellation under the stated assumptions; it does not independently constitute zero from primal bounding.
 
 In ordinary arithmetic, zero participates in at least two distinguishable operational relationships.
 
 It is the result of opposition cancellation:
-
-\[
 1\oplus(-1)=0.
-\]
-
 It is also absorbing under Contact:
-
-\[
 a\cdot0=0.
-\]
-
 Ordinary arithmetic identifies the determination participating in these relationships as the same zero.
 
 The reconstruction has adopted this identification, but its foundational necessity remains subject to investigation.
@@ -549,42 +393,20 @@ What is required for the zero constituted through opposition cancellation to obt
 Under ordinary ring conditions, the answer is familiar. Distributivity and the additive group relationships establish absorption.
 
 But our investigations have revealed that substantially weaker conditions may suffice.
-
-### 12.1. Local Distributivity
-
-Let \(s\) designate negative unity and \(F\) designate the compatible opposition flip.
+12.1. Local Distributivity
+Let $s$ designate negative unity and $F$ designate the compatible opposition flip.
 
 Assume the following relationships:
-
-\[
 a\cdot1=a,
-\]
-
-\[
 a\cdot s=F(a),
-\]
-
-\[
 1\oplus s=z,
-\]
-
 and
-
-\[
 a\oplus F(a)=z.
-\]
-
 Suppose Contact distributes over the particular Combination of opposed unity:
-
-\[
 a\cdot(1\oplus s)
 =
 (a\cdot1)\oplus(a\cdot s).
-\]
-
 Then
-
-\[
 \begin{aligned}
 a\cdot z
 &=a\cdot(1\oplus s)\\
@@ -592,132 +414,70 @@ a\cdot z
 &=a\oplus F(a)\\
 &=z.
 \end{aligned}
-\]
-
 The corresponding right-sided relationships establish
-
-\[
 z\cdot a=z.
-\]
-
 Thus, under these conditions, the cancellation determination is also absorbing under Contact.
 
 Full distributivity over arbitrary combinations is not required.
 
-If another absorbing determination \(w\) were independently available, then
-
-\[
+If another absorbing determination $w$ were independently available, then
 w\cdot z=z
-\]
-
 and
-
-\[
 w\cdot z=w.
-\]
-
 Consequently,
-
-\[
 w=z.
-\]
-
 The two roles would necessarily belong to one determination.
 
 This suggests that distributivity itself may admit distinguishable levels of availability.
 
 We can investigate distributivity over the original opposed pair, distributivity over arbitrary opposed pairs, and distributivity over arbitrary combinations without initially assuming that all three possess identical foundational requirements.
-
-### 12.2. Preservation of Cancellation
-
+12.2. Preservation of Cancellation
 Consider a related but weaker relationship.
 
 Suppose
-
-\[
 a\oplus F(a)=z.
-\]
-
 Under the compatibility of Contact with the opposition flip,
-
-\[
 b\cdot F(a)=F(b\cdot a).
-\]
-
 Consequently, if uniform opposition cancellation is available,
-
-\[
 \begin{aligned}
 (b\cdot a)\oplus(b\cdot F(a))
 &=(b\cdot a)\oplus F(b\cdot a)\\
 &=z.
 \end{aligned}
-\]
-
 The cancellation relationship has been preserved through Contact.
 
 But this calculation does not, by itself, establish
-
-\[
 b\cdot z=z.
-\]
-
 Preserving a relationship between participants is not necessarily the same as preserving the relationship between those participants and their constituted result.
 
 Distributivity connects these distinguishable aspects of mathematical structure.
 
 However, further investigation revealed that distributivity may not be necessary to establish the absorbing role of zero.
-
-### 12.3. Contact and Opposition Invariance
-
+12.3. Contact and Opposition Invariance
 We have previously investigated the compatibility of Contact with the opposition flip:
-
-\[
 F(a\cdot b)
 =
 F(a)\cdot b
 =
 a\cdot F(b).
-\]
-
-Suppose a determination \(x\) is invariant under opposition:
-
-\[
+Suppose a determination $x$ is invariant under opposition:
 F(x)=x.
-\]
-
 Then
-
-\[
 \begin{aligned}
 F(a\cdot x)
 &=a\cdot F(x)\\
 &=a\cdot x.
 \end{aligned}
-\]
-
 The result of Contact is also invariant under opposition.
 
 More generally, let
-
-\[
 K=\{x:F(x)=x\}
-\]
-
 designate the collection of opposition-invariant determinations.
 
 Under compatible Contact,
-
-\[
 a\cdot K\subseteq K
-\]
-
 and
-
-\[
 K\cdot a\subseteq K.
-\]
-
 Contact therefore preserves opposition invariance.
 
 This result does not require Combination or distributivity.
@@ -725,9 +485,7 @@ This result does not require Combination or distributivity.
 If the collection of opposition-invariant determinations contains exactly one determination, that determination must be absorbing under Contact.
 
 Absorption is therefore a particular consequence of a more general preservation relationship.
-
-### 12.4. The Persistence of Opposition
-
+12.4. The Persistence of Opposition
 This finding brought the investigation back to an earlier consideration concerning the relationship between magnitude and valence.
 
 Can magnitude obtain while the distinction between its opposed expressions does not?
@@ -739,24 +497,12 @@ Their opposed expressions obtain in an inseparable logical relationship.
 Our earlier investigations extended this consideration through the proposed persistence of opposition: a nonzero magnitude continues to admit distinguishable opposed expressions.
 
 Under this commitment, assuming zero is the sole determination of null magnitude,
-
-\[
 F(a)\neq a
 \qquad\text{whenever }a\neq0.
-\]
-
 Zero, as the determination of absent magnitude, is invariant under opposition:
-
-\[
 F(0)=0.
-\]
-
 Together, these relationships give
-
-\[
 F(a)=a\iff a=0.
-\]
-
 Zero is the unique opposition-invariant determination.
 
 This condition must be distinguished from the mere availability of an algebraic involution.
@@ -764,36 +510,24 @@ This condition must be distinguished from the mere availability of an algebraic 
 An involution can possess multiple fixed points.
 
 Under additive group conditions, where opposition is additive inversion,
-
-\[
 F(a)=a
-\]
-
 if and only if
-
-\[
 a\oplus a=0.
-\]
-
 Thus, a nonzero opposition-invariant determination would also be a determination whose Combination with itself constitutes zero.
 
 For example, under ordinary additive negation in arithmetic modulo four,
-
-\[
 -2=2
-\]
-
 and
-
-\[
 2+2=0.
-\]
-
 The determinations 0 and 2 are both invariant under additive negation.
 
 In arithmetic modulo three, however, zero is the unique fixed point.
 
 Consequently, unique opposition invariance does not require the elimination of all periodic arithmetic.
+
+Equivariance alone does not force absorption when there are multiple fixed points. For an explicit countermodel, retain ordinary addition on $\mathbb Z/4\mathbb Z$ and let $F(a)=-a$. Let $\pi$ exchange 0 and 2 while fixing 1 and 3, and transport ordinary multiplication through this permutation:
+a\star b=\pi^{-1}(\pi(a)\pi(b)).
+This Contact operation is associative and commutative, has identity 1, and is equivariant on both sides because $\pi$ commutes with negation. Yet $0\star0=2$, and 2 rather than 0 is absorbing. Thus equivariance and the identity and associativity conditions do not suffice. An exhaustive enumeration of all $4^9$ binary tables with identity 1 on this labeled carrier gives eight associative tables satisfying both equivariance conditions, six of which fail absorption at zero. No commutativity filter is required for this count.
 
 Nor is unique opposition invariance necessary for absorption: zero remains absorbing in arithmetic modulo four despite the existence of another fixed point.
 
@@ -804,42 +538,28 @@ A prohibition against nonzero self-cancellation would be sufficient to establish
 However, such a prohibition need not be independently introduced if it already follows from the persistence of distinguishable opposition.
 
 Whether that persistence necessarily follows from primal unity remains a foundational question. Nevertheless, its consequences can be investigated independently.
-
-### 12.5. Absorption Without Distributivity
-
+12.5. Absorption Without Distributivity
 Suppose zero is the unique opposition-invariant determination and Contact remains compatible with opposition when zero participates.
 
 Then
-
-\[
 \begin{aligned}
 F(a\cdot0)
 &=a\cdot F(0)\\
 &=a\cdot0.
 \end{aligned}
-\]
-
 The result of Contact with zero is invariant under opposition.
 
 But zero is the unique determination possessing that condition.
 
 Consequently,
-
-\[
 \boxed{a\cdot0=0.}
-\]
-
 The corresponding argument establishes
-
-\[
 \boxed{0\cdot a=0.}
-\]
-
 This result requires neither general nor local distributivity.
 
 Indeed, the argument does not require Combination, associativity or a Contact identity.
 
-It requires only the compatibility of Contact with opposition and the uniqueness of the opposition-invariant determination.
+It requires Contact to be defined when zero participates, equivariance on both sides including those products, $F(0)=0$, and the fixed-point set $K={0}$.
 
 The absorbing role of zero may therefore be understood through its unique valence condition rather than through a distributive relationship between Contact and Combination.
 
@@ -848,74 +568,40 @@ This is a substantially more economical conditional explanation.
 There is also an alternative derivation when associative Contact is available and negative unity acts as the opposition flip throughout the structure.
 
 Let
-
-\[
 F(a)=a\cdot s.
-\]
-
 Since
-
-\[
 F(0)=0,
-\]
-
 we have
-
-\[
 0\cdot s=0.
-\]
-
 Associativity then gives
-
-\[
 \begin{aligned}
 F(a\cdot0)
 &=(a\cdot0)\cdot s\\
 &=a\cdot(0\cdot s)\\
 &=a\cdot0.
 \end{aligned}
-\]
-
-Unique opposition invariance again establishes absorption.
+Unique opposition invariance again establishes left absorption. For the other side, associativity gives $F(0\cdot a)=(0\cdot a)\cdot s$, but the displayed right-action assumption alone does not directly reduce this expression. If $s$ is central (or the flip is also given by left multiplication by $s$), then $F(0\cdot a)= (0\cdot s)\cdot a=0\cdot a$, giving right absorption as well. Under these conditions the absorption argument reduces to the single relation $0\cdot s=0$.
 
 This alternative does not independently establish the availability of Contact over zero. It shows that, when Contact is available and the action of negative unity is retained, general opposition compatibility need not be separately imposed to obtain the result.
-
-### 12.6. Existence and Uniqueness of the Contact Extension
-
+12.6. Existence and Uniqueness of the Contact Extension
 The preceding arguments determine what the result of Contact with zero must be, provided that Contact is available over zero and retains its compatibility with opposition.
 
 But does such an extension exist?
 
-Consider an existing mathematical structure \(M\) equipped with a total Contact operation and an involutive opposition flip \(F\), compatible with Contact on both sides.
+Consider an existing mathematical structure $M$ equipped with a total Contact operation and an involutive opposition flip $F$, compatible with Contact on both sides.
 
-Suppose every determination in \(M\) is distinguishable from its opposition:
-
-\[
+Suppose every determination in $M$ is distinguishable from its opposition:
 F(a)\neq a
 \qquad\text{for every }a\in M.
-\]
-
-Adjoin a new determination, designated \(0\), giving
-
-\[
+Adjoin a new determination, designated $0$, giving
 M_0=M\cup\{0\},
-\]
-
-where \(0\notin M\).
+where $0\notin M$.
 
 Extend the opposition flip by
-
-\[
 F(0)=0.
-\]
-
 Retain every previously available Contact relationship and define
-
-\[
 a\cdot0=0\cdot a=0
-\]
-
-for every \(a\in M_0\).
+for every $a\in M_0$.
 
 This extension preserves opposition compatibility.
 
@@ -927,7 +613,7 @@ Every original determination remains distinguishable from its opposition, and ze
 
 The preceding argument establishes that no other total Contact extension preserving these conditions can assign a different result to Contact with zero.
 
-Thus, the extension exists and is unique under the stipulated conditions.
+Existence is established by the explicit definition above. The substantive additional result is uniqueness among total extensions satisfying the stipulated conditions.
 
 The absorbing relationship need not be independently selected from among several compatible possibilities.
 
@@ -938,9 +624,7 @@ This is stronger than merely demonstrating that an absorbing zero can be consist
 It establishes that absorption is forced within the specified class of extensions.
 
 This does not yet establish that the extension necessarily obtains within the reconstruction. Mathematical admissibility and uniqueness must still be distinguished from foundational availability.
-
-### 12.7. Availability and Structural Restriction
-
+12.7. Availability and Structural Restriction
 The remaining question is consequently not what result Contact with zero should produce.
 
 It is whether there is a reason to exclude zero from participation in Contact.
@@ -949,7 +633,7 @@ Throughout much of the reconstruction, we have demanded justification for extend
 
 But there is a complementary question:
 
-*When a new numerical determination becomes available, what warrants excluding it from an already available mathematical operation?*
+When a new numerical determination becomes available, what warrants excluding it from an already available mathematical operation?
 
 Contact was available over opposed unity before zero was constituted.
 
@@ -977,7 +661,7 @@ On the contrary, the investigation has established the existence and uniqueness 
 
 This suggests a methodological consideration:
 
-*The order in which mathematical determinations become available does not independently establish restrictions upon their participation in previously available mathematical relationships.*
+The order in which mathematical determinations become available does not independently establish restrictions upon their participation in previously available mathematical relationships.
 
 The principle does not establish unrestricted operational availability. It requires that restrictions, like expansions, be subjected to mathematical investigation.
 
@@ -986,25 +670,15 @@ We have previously sought to minimize independently imposed assumptions without 
 Perhaps the same economy should apply to the restrictions we impose upon those determinations.
 
 We should minimize unwarranted restrictions as well as unwarranted assumptions.
-
-## 13. An Earlier Encounter with Zero
-
+13. An Earlier Encounter with Zero
 The investigation of the absorbing relationship of zero also brought me back to some of my much earlier explorations of arithmetic.
 
 In those investigations, I considered the relationship
-
-\[
 5\times0=0
-\]
-
 through the description of five repeated zero times.
 
 The reversed expression,
-
-\[
 0\times5=0,
-\]
-
 could be described as zero repeated five times.
 
 The descriptions are distinguishable.
@@ -1029,24 +703,12 @@ It cannot therefore independently establish the foundational priority of Contact
 
 We can now distinguish at least three relationships associated with zero:
 
-**Opposition cancellation**
-
-\[
+Opposition cancellation
 1\oplus(-1)=0.
-\]
-
-**Contact absorption**
-
-\[
+Contact absorption
 a\cdot0=0.
-\]
-
-**Empty accumulation**
-
-\[
+Empty accumulation
 \sum_{j\in\varnothing}a_j=0.
-\]
-
 Ordinary arithmetic identifies the results of these relationships.
 
 But their distinguishable descriptions permit us to investigate what warrants that identification.
@@ -1058,61 +720,35 @@ The relationship between these determinations and empty accumulation remains ava
 The earlier repeated-addition account is therefore not rendered irrelevant by the subsequent reconstruction.
 
 Its limitations as a foundational explanation do not eliminate the mathematical relationships it helped make visible.
-
-## 14. Contact, Combination and the Availability of Primes
-
+14. Contact, Combination and the Availability of Primes
 A separate investigation concerned the distinguishable generative capacities of Contact and Combination.
 
 Within ordinary positive integer arithmetic, Contact cannot introduce a prime factor absent from its participants.
 
 For example,
-
-\[
 12\cdot35=420.
-\]
-
 The prime factors of the result are drawn entirely from the prime factors of the participants.
 
-More generally, if \(P(n)\) designates the set of prime divisors of a positive integer \(n\), then
-
-\[
+More generally, if $P(n)$ designates the set of prime divisors of a positive integer $n$, then
 P(ab)=P(a)\cup P(b).
-\]
-
 Combination can behave differently.
 
 Consider
-
-\[
 6+35=41.
-\]
-
 The result possesses a prime factor absent from either participant.
 
 This is not true of every sum:
-
-\[
 6+6=12
-\]
-
 introduces no new prime factors.
 
 However, if two positive integers are coprime, every prime factor of their sum is absent from both participants.
 
-Suppose a prime \(p\) divides both \(a\) and \(a+b\). It must also divide \(b\), contradicting the coprimality of \(a\) and \(b\).
+Suppose a prime $p$ divides both $a$ and $a+b$. It must also divide $b$, contradicting the coprimality of $a$ and $b$. The argument is symmetric for a prime dividing $b$ and $a+b$.
 
 Consequently, when
-
-\[
 \gcd(a,b)=1,
-\]
-
 we have
-
-\[
 P(a+b)\cap(P(a)\cup P(b))=\varnothing.
-\]
-
 This demonstrates that Contact and Combination possess substantially different generative capacities within integer arithmetic.
 
 It also suggests that succession need not be the only means through which new prime magnitudes become operationally available.
@@ -1124,18 +760,15 @@ Whether succession nevertheless constitutes a necessary underlying mathematical 
 These findings do not independently establish integer arithmetic from primal unity.
 
 Their significance is diagnostic. They make visible structural distinctions between operations ordinarily understood primarily through calculation.
-
-## 15. An Encounter with the Field with One Element
-
-During these investigations, I encountered a discussion of the field with one element, conventionally designated \(\mathbb F_1\).
+15. An Encounter with the Field with One Element
+During these investigations, I encountered a discussion of the field with one element, conventionally designated $\mathbb F_1$.
 
 I was immediately struck by certain correspondences with the reconstruction.
 
 My initial public response was simply:
+({}) a field with one element?
 
-> ({}) a field with one element?
->
-> ({unnamable}namable)
+({unnamable}namable)
 
 The question mark is important.
 
@@ -1146,25 +779,13 @@ The field with one element is not a field in the conventional algebraic sense. S
 In monoid-based approaches, multiplicative structure is available without requiring addition.
 
 A common representation of the basic pointed multiplicative structure is
-
-\[
 \{0,1\}.
-\]
-
 Extensions can be represented through roots of unity:
-
-\[
 \{0\}\cup\mu_n,
-\]
-
-where \(\mu_n\) is the multiplicative group of nth roots of unity.
+where $\mu_n$ is the multiplicative group of nth roots of unity.
 
 The nonzero multiplicative structures encountered in the dyadic extensions are the cyclic groups whose chain I had already been investigating before I encountered the field with one element:
-
-\[
 C_2,\ C_4,\ C_8,\ C_{16},\ldots
-\]
-
 The corresponding multiplicative groups are isomorphic.
 
 That is a statement about particular mathematical structures, not an identification of the frameworks.
@@ -1179,62 +800,32 @@ The zero of a pointed multiplicative monoid is characterized by its absorbing re
 
 The reconstruction encounters zero through opposition cancellation and subsequently investigates its absorbing relationship.
 
-Similarly, the single multiplicative unit of a basic \(\mathbb F_1\) structure does not independently express the inseparable relationship of opposed unity proposed in my account.
+Similarly, the single multiplicative unit of a basic $\mathbb F_1$ structure does not independently express the inseparable relationship of opposed unity proposed in my account.
 
 The correspondence is therefore partial.
 
 But a correspondence need not be absolute to be informative.
-
-## 16. Blueprints and Partial Mathematical Availability
-
+16. Blueprints and Partial Mathematical Availability
 Further investigation of the field with one element led to the mathematical framework of blueprints developed by Oliver Lorscheid.
 
 Blueprints permit multiplicative structures to be equipped with specified additive relations without requiring every formal sum to correspond to an element of the original multiplicative structure.
 
 Of particular interest is the blueprint Lorscheid denotes
-
-\[
 \mathbb F_{1^2},
-\]
+the case $n=2$ of his cyclotomic extensions $\mathbb F_{1^n}$.
 
-the case \(n=2\) of his cyclotomic extensions \(\mathbb F_{1^n}\).
-
-In the construction described in Section 1.10 of *The Geometry of Blueprints, Part I*, the underlying multiplicative monoid is
-
-\[
+In the construction described in Section 1.10 of The Geometry of Blueprints, Part I, the underlying multiplicative monoid is
 A=\{0\}\cup\mu_n.
-\]
-
 Its pre-addition is generated by
-
-\[
 0\equiv\varnothing
-\]
-
-and, for every nontrivial subgroup \(H\) of \(\mu_n\),
-
-\[
+and, for every nontrivial subgroup $H$ of $\mu_n$,
 \sum_{h\in H}h\equiv0.
-\]
-
-For \(n=2\), the underlying multiplicative structure is
-
-\[
+For $n=2$, the underlying multiplicative structure is
 \{0\}\cup\mu_2=\{0,1,-1\}.
-\]
-
 There is only one nontrivial subgroup, giving the opposition relation
-
-\[
 1+(-1)\equiv0.
-\]
-
 The resulting blueprint can be represented as
-
-\[
-\{0,\pm1\}\langle1+(-1)\equiv0\rangle.
-\]
-
+\{0,\pm1\}\langle0\equiv\varnothing,\ 1+(-1)\equiv0\rangle.
 This is close to the mathematical environment reached in the reconstruction following the constitution of zero.
 
 It is a correspondence between structures, not an identification.
@@ -1248,11 +839,7 @@ Blueprints therefore do not eliminate distributivity at the level of formal alge
 What they avoid is the requirement that every formal sum possess a value within the original multiplicative carrier.
 
 For example,
-
-\[
 1+1
-\]
-
 can remain a formal sum without being identified with any of the three original determinations.
 
 The blueprint illuminates a distinction that had become increasingly important to the investigation: the availability of particular additive relationships need not establish the availability of a total addition operation over the original determinations.
@@ -1262,53 +849,27 @@ The Combination of opposed unity may therefore be established without requiring 
 This is not a proof of the proposed foundational account.
 
 It is, however, an established mathematical example of a distinction that the reconstruction had found reason to investigate before encountering it.
-
-## 17. Dyadic Subgroup Cancellation
-
+17. Dyadic Subgroup Cancellation
 The investigation of Lorscheid's cyclotomic blueprints led to a further mathematical observation.
 
 Consider the cyclic group
-
-\[
 C_{2^k}=\langle s\rangle,
-\]
-
-where \(k\geq1\).
+where $k\geq1$.
 
 Its unique element of order two is
-
-\[
 \varepsilon=s^{2^{k-1}}.
-\]
-
-Every nontrivial subgroup \(H\) of \(C_{2^k}\) contains \(\varepsilon\).
+Every nontrivial subgroup $H$ of $C_{2^k}$ contains $\varepsilon$.
 
 Consequently, every such subgroup can be partitioned into opposed pairs of the form
-
-\[
 \{h,\varepsilon h\}.
-\]
-
 Suppose the opposition cancellation relation
-
-\[
 1+\varepsilon\equiv0
-\]
-
 is available.
 
-Under multiplication compatibility of the formal relations, multiplication by \(h\) gives
-
-\[
+Under multiplication compatibility of the formal relations, multiplication by $h$ gives
 h+\varepsilon h\equiv0.
-\]
-
 Under addition compatibility, the subgroup sum therefore satisfies
-
-\[
 \sum_{h\in H}h\equiv0.
-\]
-
 Thus, for the dyadic cyclic groups, all nontrivial subgroup-sum cancellation relations follow from the single opposition cancellation relation.
 
 This result is available at the level of formal additive relations. It does not require passage to a ring in which every sum has a value in the original multiplicative structure.
@@ -1324,9 +885,7 @@ A cyclic group of order six can contain both pairwise and threefold subgroup can
 The question therefore arises whether binary opposition is foundational to cancellation itself or whether it is the first encountered instance of a more general relationship among mathematical orientations.
 
 This remains open.
-
-## 18. Opposition Cancellation and Cyclotomic Arithmetic
-
+18. Opposition Cancellation and Cyclotomic Arithmetic
 The correspondence can be developed further through universal ring constructions.
 
 Unlike the chain of Contact structures discussed earlier, these quotients were developed after, and informed by, the encounter with the field with one element.
@@ -1338,64 +897,35 @@ In Lorscheid's framework, the associated ring of a blueprint is constructed from
 For the dyadic cyclotomic blueprints, the preceding subgroup argument establishes that the opposition relation accounts for the other subgroup-sum relations.
 
 Beginning with four orientations,
-
-\[
 C_4=\{1,s,s^2,s^3\},
 \qquad s^4=1,
-\]
-
 we may introduce free ring structure and impose the opposition cancellation relation
-
-\[
 1+s^2=0.
-\]
-
 The resulting ring is
-
-\[
 \mathbb Z[t]/(t^4-1,t^2+1)
 \cong
 \mathbb Z[i].
-\]
-
 These are the Gaussian integers.
 
 The same construction extends through the dyadic roots-of-unity sequence.
+Initial Contact structure	Opposition relation	Resulting ring
+$C_2$	$1+s=0$	$\mathbb Z$
+$C_4$	$1+s^2=0$	$\mathbb Z[i]$
+$C_8$	$1+s^4=0$	$\mathbb Z[\zeta_8]$
+$C_{16}$	$1+s^8=0$	$\mathbb Z[\zeta_{16}]$
 
-| Initial Contact structure | Opposition relation | Resulting ring |
-|---|---|---|
-| \(C_2\) | \(1+s=0\) | \(\mathbb Z\) |
-| \(C_4\) | \(1+s^2=0\) | \(\mathbb Z[i]\) |
-| \(C_8\) | \(1+s^4=0\) | \(\mathbb Z[\zeta_8]\) |
-| \(C_{16}\) | \(1+s^8=0\) | \(\mathbb Z[\zeta_{16}]\) |
 
 In general,
-
-\[
 \mathbb Z[C_{2^k}]/(1+s^{2^{k-1}})
 \cong
 \mathbb Z[\zeta_{2^k}],
 \qquad k\geq1.
-\]
-
 The corresponding polynomial relation is
-
-\[
 t^{2^{k-1}}+1=0.
-\]
-
 For powers of two, this polynomial is the cyclotomic polynomial
-
-\[
 \Phi_{2^k}(t)=t^{2^{k-1}}+1.
-\]
-
 It also divides
-
-\[
 t^{2^k}-1.
-\]
-
 The original cyclic relation is therefore retained in the quotient.
 
 These are familiar mathematical constructions. Their significance here is the relationship they express between multiplicative orientation, additive availability and opposition cancellation.
@@ -1405,8 +935,6 @@ The computations presented here are consequences of the associated-ring construc
 They also demonstrate how previously available arithmetic structures can remain available within expanded structures.
 
 With compatible choices of roots,
-
-\[
 \mathbb Z
 \subset
 \mathbb Z[i]
@@ -1415,8 +943,6 @@ With compatible choices of roots,
 \subset
 \mathbb Z[\zeta_{16}]
 \subset\cdots.
-\]
-
 The introduction of additional orientations need not eliminate the arithmetic relationships already established within the original orientation.
 
 Expansion does not necessarily require replacement.
@@ -1426,38 +952,24 @@ Nevertheless, the passage to these rings introduces total addition, additive inv
 The ring constructions therefore supply considerably more mathematical structure than the opposition cancellation relationship alone.
 
 They remain mathematical investigations of the proposed relationships rather than foundational derivations of the resulting arithmetic.
-
-## 19. Tracts and the Preservation of Nullity
-
+19. Tracts and the Preservation of Nullity
 Another established mathematical framework of interest is the theory of tracts developed by Matthew Baker and Nathan Bowler.
 
-A tract begins with an abelian group \(G\) and a specified collection of null formal sums
-
-\[
+A tract begins with an abelian group $G$ and a specified collection of null formal sums
 N_G\subseteq\mathbb N[G].
-\]
-
 Among its defining conditions are the following:
 
 The empty formal sum is null.
 
 The multiplicative identity alone is not null.
 
-There is a unique element \(\varepsilon\in G\) satisfying
-
-\[
+There is a unique element $\varepsilon\in G$ satisfying
 1+\varepsilon\in N_G.
-\]
+The null collection is preserved under multiplication by elements of $G$.
 
-The null collection is preserved under multiplication by elements of \(G\).
-
-The distinguished element \(\varepsilon\) satisfies
-
-\[
+The distinguished element $\varepsilon$ satisfies
 \varepsilon^2=1.
-\]
-
-No total addition operation on the group is required.
+No total addition operation on the group is required. The abelian group condition is part of the tract definition; the correspondence does not require adopting global Contact commutativity as a foundational axiom.
 
 This framework may offer a particularly interesting structural correspondence with the order of investigation in the reconstruction.
 
@@ -1480,26 +992,22 @@ The tract framework does not independently derive this result from primal boundi
 The opposition relationship is stipulated within the tract framework. Its foundational necessity is not established by the definition.
 
 The correspondence is therefore informative but remains partial.
-
-## 20. Distinguishable Levels of Mathematical Structure
-
+20. Distinguishable Levels of Mathematical Structure
 The investigations of Contact, zero, blueprints and tracts suggest that mathematical structures ordinarily presented together may admit distinguishable levels of availability.
 
 The following table is not intended as a universal hierarchy or as a claim that every structure embeds into the next.
 
 It identifies relationships that can be investigated separately.
+Mathematical environment	Relationships made available
+Contact group	Multiplicative composition, identity and inverses
+Contact group with opposed orientations	Distinguishable opposition and its compatibility with Contact
+Pointed multiplicative monoid	Multiplicative structure with an absorbing zero
+Tract	Multiplicative group with specified null formal sums
+Blueprint	Multiplicative monoid with compatible formal additive relations
+Ring	Total addition, additive inverses and distributivity
 
-| Mathematical environment | Relationships made available |
-|---|---|
-| Contact group | Multiplicative composition, identity and inverses |
-| Contact group with opposed orientations | Distinguishable opposition and its compatibility with Contact |
-| Pointed multiplicative monoid | Multiplicative structure with an absorbing zero |
-| Tract | Multiplicative group with specified null formal sums |
-| Blueprint | Multiplicative monoid with compatible formal additive relations |
-| Ring | Total addition, additive inverses and distributivity |
 
 The investigation has also identified a number of distinguishable relationships associated with zero and Combination:
-
 - Opposition between participants.
 - Nullity of a formal sum.
 - Cancellation through Combination.
@@ -1511,7 +1019,6 @@ The investigation has also identified a number of distinguishable relationships 
 - Distributivity over particular combinations.
 - General distributivity.
 - Total Combination.
-
 These relationships need not all be introduced through the same foundational commitment.
 
 The recent investigation establishes that unique opposition invariance and compatible Contact are sufficient to establish absorption.
@@ -1519,9 +1026,7 @@ The recent investigation establishes that unique opposition invariance and compa
 The existence and uniqueness of the corresponding Contact extension further distinguish the determination of an operational result from the availability of the operation itself.
 
 An important part of the continuing investigation will be to determine which of these relationships necessarily follow from others, which require independent commitments, and which can be understood as distinguishable expressions of the same constitution.
-
-## 21. Correspondence Without Equivalence
-
+21. Correspondence Without Equivalence
 The encounter with the field with one element resembles an earlier encounter with the empty set.
 
 Primal bounding possesses certain properties that make comparison with the empty set interesting.
@@ -1557,9 +1062,7 @@ It does not independently establish necessity.
 Established mathematics is employed throughout this investigation as a means of interrogation, comparison and adversarial examination.
 
 It is not assumed in advance to exhaust the possible mathematical relationships that may obtain within the proposed foundations.
-
-## 22. What Are We Reconstructing?
-
+22. What Are We Reconstructing?
 The investigations have brought me back to a question concerning the original constitution of primal unity.
 
 Much of the subsequent work has proceeded as though mathematics must be generated from a small inventory of initially available numerical determinations.
@@ -1586,7 +1089,7 @@ Conversely, the absence of a warranted identification does not, by itself, estab
 
 Universal mathematical constructions provide one means of investigating these questions. They permit us to examine the consequences of stipulated relationships without introducing additional identifications that those relationships do not require.
 
-But whether the constitution of the namable itself warrants such unrestricted mathematical determination remains unresolved.
+The scope of possibility belongs to the constitution of the whole. Whether a particular unrestricted extension is warranted by the relationships presently established remains unresolved.
 
 Throughout much of the investigation, we have demanded justification for mathematical expansion while sometimes permitting mathematical restriction to obtain without comparable scrutiny.
 
@@ -1606,16 +1109,165 @@ If mathematics is discovered rather than invented, the order in which mathematic
 
 This suggests a reconsideration of the project itself.
 
-*Are we reconstructing mathematics from unity, or are we reconstructing our access to mathematics through unity?*
+Are we reconstructing mathematics from unity, or are we reconstructing our access to mathematics through unity?
 
 I do not yet have a complete answer.
 
 But the distinction may allow the investigation to proceed without imposing unnecessary restrictions upon what can obtain within the namable.
+23. Retention of Unity Through Mathematical Expansion
+The remaining sections extend the questions raised in Section 22, examining how mathematical determinations may be articulated without enlarging the scope of primal unity.
 
----
+The constitution of primal unity must be distinguished from unit magnitude and from the operational identity of Contact. These are distinguishable relationships, even where they admit the same numerical designation.
 
-## Conclusion
+For example, the relationship $aa^{-1}=1$ in a multiplicative group expresses operational unity. It does not independently establish the constitution of primal unity.
 
+If second bounding encompasses the entire namable, further mathematical determination does not enlarge its scope. Nor does the cancellation of particular participants restore a unity that their distinction had destroyed.
+
+The unity of the whole remains invariant through the articulation of its determinations. This is a consequence of the adopted conception of the whole, not a claim that every particular mathematical invariant follows from primal unity alone.
+24. Opposition and Invariance
+Additive inversion, multiplicative inversion and Contact-induced reversal are distinguishable relationships. In ordinary arithmetic they are expressed respectively by $x\mapsto -x$, $x\mapsto x^{-1}$ and $x\mapsto (-1)x$, where the relevant operations are available.
+
+On opposed numerical unity, multiplicative inversion fixes both participants, whereas Contact-induced reversal exchanges them. In complex arithmetic, $i$ and $-i$ are both additive and multiplicative inverses; $2i$ and $-2i$ are additive but not multiplicative inverses.
+
+An involution $F$ preserves the unordered collection consisting of $x$ and $F(x)$. But involution alone does not establish the particular nature of opposition: an arbitrary exchange may also be involutive.
+
+Nor does a shared invariant independently establish opposition. The points on a unit circle share unit magnitude without every pair being antipodal.
+
+We should distinguish incidental invariance, invariance warranted by a specified structure, and the invariance of the scope of primal unity. The possibility that opposition involves simultaneous retention and reversal warrants investigation, but is not yet a sufficient general characterization.
+25. Contact and Combination Through Prime Exponents
+The positive rational numbers provide an exact correspondence between multiplicative composition and additive composition of prime exponents.
+
+For a positive rational number $x$, let $v_p(x)$ denote the exponent of the prime $p$ in its unique prime factorization. Negative exponents are permitted, and only finitely many exponents are nonzero.
+
+Define
+V(x)=(v_p(x))_{p\text{ prime}}.
+Then
+V(xy)=V(x)+V(y),\qquad V(1)=0,\qquad V(x^{-1})=-V(x).
+The multiplicative group of positive rationals is therefore isomorphic to the direct sum of copies of the additive integers indexed by primes.
+
+For example, using coordinates corresponding to 2, 3 and 5,
+V(12/25)=(2,1,-2),\qquad V(5/6)=(-1,-1,1).
+Their sum is $(1,0,-1)$, corresponding to $2/5$, the product of the original participants.
+
+Multiplicative reversal preserves prime support and the absolute values of the prime exponents while reversing their signs. These invariants are not ordinary numerical magnitude, nor do they independently distinguish inverse pairs: several different sign assignments may share the same absolute exponent vector.
+
+Unlike multiplication, numerical addition does not become coordinatewise addition in prime-exponent coordinates; the new prime in $6+35=41$ in Section 14 illustrates this asymmetry.
+
+The correspondence does not establish foundational equivalence between Contact and Combination. It employs already available integers, prime factorization and additive structure. Zero is excluded from the multiplicative group, and negative rational participants require an additional sign coordinate.
+26. Mathematical Expansion as Articulation
+The investigations have distinguished numerical, orientational, dimensional, operational, relational and representational expansion.
+
+These need not occur together. A cyclic Contact structure can expand without an increase in magnitude. A new representation can reveal relationships already warranted by a structure without independently constituting them.
+
+The inclusion of a two-element cyclic group into a four-element cyclic group retains the earlier distinctions. By contrast, the quotient from the integers to arithmetic modulo three identifies certain determinations within the quotient. It does not eliminate the distinctions from the integer structure itself.
+
+Expansion may therefore be understood, provisionally, as articulation within the namable rather than enlargement of the scope of primal unity.
+
+This does not establish that all particular mathematical relationships are entailed by the presently specified foundations.
+27. Determination Without Operational Generation
+The order in which a determination becomes accessible to inquiry need not be its order of constitution. Temporal, epistemic and constitutive priority must remain distinguishable.
+
+An unnamed relationship may already be warranted by a specified structure. This differs from a relationship that is underdetermined by the available premises, as illustrated by the alternative outcomes of like-valence Combination in integer and modular arithmetic.
+
+Even a finite structure can warrant indefinitely many statements. For example, the powers of negative unity alternate according to parity. The external indexing of these statements by integers does not establish that the Contact structure internally generates those integers.
+
+Cardinality, generative capacity and deductive richness are distinguishable.
+
+Before seeking an additional constitution, we should investigate whether the relationship in question is already warranted by what has obtained. Mathematical determination requires warrant, not necessarily operational generation.
+28. Participants and Transformations
+Contact over opposed unity admits a faithful transformational representation. Let
+I(x)=1\cdot x,\qquad F(x)=(-1)\cdot x.
+Then $I^2=I$, $F^2=I$ and $IF=FI=F$, where juxtaposition denotes composition of transformations.
+
+More generally, for a group with identity $e$, define $T_a(x)=ax$. Associativity gives
+T_a\circ T_b=T_{ab},\qquad T_a(e)=a,\qquad T_a^{-1}=T_{a^{-1}}.
+The representation is faithful because evaluation at the identity recovers the participant. This is the left regular representation. Its transformations are bijections of the carrier, but for $a\neq e$ they are never automorphisms of the original group operation, since $T_a(e)=a\neq e$ and group automorphisms fix the identity.
+
+The correspondence distinguishes the participant, its transformational role and the identity transformation without requiring additional numerical participants.
+
+Whether participants and transformations should be understood as independently constituted or as distinguishable expressions of a common constitution remains open.
+29. Magnitude and Transformational Structure
+Removing numerical labels from the two-element transformational structure retains identity, closure, reversibility and the unique nonidentity involution. It does not independently establish numerical magnitude or additive opposition.
+
+Suppose a group admits a positive multiplicative magnitude function $m$, so that $m(ab)=m(a)m(b)$. Positivity implies $m(e)=1$. For a participant $a$ of finite order $n$,
+a^n=e\quad\Longrightarrow\quad m(a)^n=1\quad\Longrightarrow\quad m(a)=1.
+Every finite-order participant necessarily has unit magnitude under such a function. This applies to the finite cyclic Contact structures investigated earlier. The converse does not hold: a complex unit of irrational angular fraction has infinite order.
+
+If $m(a)\ne 1$, successive nonnegative powers of $a$ possess distinct magnitudes, since $m(a^k)=m(a)^k$. Contact can therefore produce numerical expansion once such a participant is available.
+
+These results are conditional on positive multiplicativity. Abstract group structure does not independently establish an intrinsic magnitude channel.
+
+Nevertheless, relationships in one channel can constrain determinations in another. Separability does not entail independence.
+30. Distinguishable Channels and Common Constitution
+Just as primal bounding does not subsequently produce primal distinction, the first numerical determination does not subsequently produce its opposed expressions. When numerical unity obtains, opposed unity is the nature of what has obtained.
+
+Magnitude and valence are distinguishable aspects of this constitution. Their distinguishability does not establish that either requires separate constitution.
+
+Three senses of independence must be distinguished:
+- Descriptive independence: one aspect may be described without describing another.
+- Operational independence: one channel may be evaluated without evaluating another.
+- Constitutive independence: one determination may obtain independently of another.
+Earlier investigations established operational separability in particular mathematical environments, not constitutive independence.
+
+For nonzero real participants, $a+b=0$ holds precisely when
+|a|=|b|,\qquad v(a)=-v(b).
+Equal magnitude and opposed valence are distinguishable relationships. Neither is sufficient alone. The cancellation relationship jointly constrains both channels.
+
+This does not establish that every mathematical channel necessarily obtains in this manner. It warrants reconsideration of the assumption that distinguishable channels must possess independent foundations.
+31. Distinction Without Independent Constitution
+The earlier Peircean example of taller and shorter illustrates distinguishable comparative roles that necessarily obtain together. Neither corresponding role obtains independently of the comparative relationship. The relationship warrants both their distinction and their inseparability.
+
+In opposed numerical unity, common magnitude does not distinguish the two expressions; opposed valence does. Neither expression is constituted first and subsequently brought into opposition with the other.
+
+Within Contact, positive unity constitutes identity and negative unity constitutes involutive reversal. These operational roles are distinguishable from orientational opposition without requiring additional numerical participants.
+
+This suggests a candidate general principle:
+
+A constitutive relationship may warrant both the distinction and the inseparability of its determinations.
+
+This is not yet asserted as a universal account of mathematical distinction. Relationships need not always be understood as obtaining between independently available determinations. Determinations may obtain as the nature of a relationship itself.
+32. Constraint as a Condition of Possibility
+A constraint may constitute the conditions under which a determination becomes possible rather than merely restrict an independently available collection of determinations.
+
+Primal bounding is primal distinction. Second bounding constitutes the namable as one whole without enumerating its contents.
+
+In established mathematics, group axioms constrain composition while warranting identity and inverse relationships. An oriented axis constrains orientation while admitting opposed directional relationships. These examples do not establish that all constraints are constitutive in the same sense.
+
+The constitution of a whole establishes not only the relationships that necessarily obtain within it, but also the scope of relationships that may obtain within it. This follows from the adopted conception of constitution as establishing the nature of the whole.
+
+The constitution of possibility does not require the independent determination or enumeration of every possibility. This distinction is already present in second bounding, which encompasses the entire namable without specifying its contents.
+
+What remains open is not whether mathematical possibility belongs to the constitution of the whole, but which particular mathematical relationships are possible, which are necessary, and what warrants their determination.
+
+This does not establish that our presently stated premises exhaustively specify that constitution or that every formally consistent extension necessarily obtains.
+33. The Limits of Reduction
+Suppose an established constitution necessarily warrants two distinguishable relationships. If neither requires an additional foundational assumption, foundational economy has been achieved. It does not follow that the relationships are identical or that either can be eliminated from the constituted structure.
+
+Foundational economy minimizes independent assumptions. Deductive economy avoids independently establishing what already follows. Descriptive economy expresses established relationships efficiently. None independently warrants structural elimination.
+
+A relationship may be unnecessary as a primitive while remaining necessary within the structure constituted through those primitives. Omission from a description does not establish elimination from the structure described.
+
+The objective is not to reduce mathematics to the smallest possible collection of determinations. It is to discover the most economical account of what obtains.
+
+Economy of constitution can coexist with richness of determination.
+34. Methodological Commitments
+Economy Without Impoverishment
+Independent assumptions should be minimized. Unwarranted restrictions should receive the same scrutiny as unwarranted assumptions. Neither requires the elimination of legitimately established mathematical determinations. Foundational simplicity need not entail structural simplicity.
+Conviction Without Immunity
+An investigation requires sufficient commitment to its premises for their consequences to be meaningfully examined. Adoption of a foundational commitment does not establish its immunity to correction. Being wrong, and discovering precisely why, is part of the mathematical and philosophical work. Established consequences must be distinguished from provisional commitments, conditional results and unresolved conjectures.
+Retention Without Dogmatism
+Whatever obtains, remains.
+
+Discovering a more economical foundation for a mathematical determination does not eliminate that determination. Neither omission from a description nor identification within a particular construction independently establishes elimination from the entirety of the namable.
+
+This principle does not protect erroneous claims from correction. The retention of established mathematical structure must be distinguished from the retention of our beliefs concerning that structure.
+Distinction Without Presumed Independence
+Distinguishable aspects of a mathematical constitution need not require independent constitution. Descriptive and operational separability do not independently establish constitutive independence. Where multiple determinations obtain through a common constitution, their distinctions should be retained without unnecessarily multiplying foundational assumptions.
+Constraint Without Presumed Deprivation
+Constraints may constitute possibilities rather than merely restrict them. Closure within a particular structure does not establish the exhaustion of mathematical possibility. Operational inaccessibility does not independently establish ontological exclusion. The warrant for restriction must be examined alongside the warrant for expansion.
+
+These commitments are methodological rather than additional mathematical axioms. They govern how the investigation proceeds, how its findings are evaluated and how established determinations are retained.
+Conclusion
 The investigations following primal bounding have not produced a completed reconstruction of arithmetic.
 
 They have, however, revealed a number of distinguishable mathematical relationships that warrant further examination.
@@ -1650,23 +1302,29 @@ I began this investigation by asking what necessarily follows from primal distin
 
 I am increasingly interested in a related question: what becomes available to mathematical investigation once distinction and unity are understood through their constitutive relationship?
 
+The continuing investigations distinguish common constitution from independent constitution, and operational separability from constitutive independence. The scope of mathematical possibility belongs to the constitution of the whole, although the warrant for particular possibilities and necessities remains under investigation.
+
+Our objective is the most economical account of what obtains, not the least amount of mathematics that can obtain.
+
+Economy without impoverishment.
+
+Conviction without immunity.
+
+Retention without dogmatism.
+
+Whatever obtains, remains.
+
 The work continues.
-
----
-
-## Preliminary References
-
+Preliminary References
 - Jones, Warren. Original publication on primal bounding, November 24, 2026.
-- Tits, Jacques. *Sur les analogues algébriques des groupes semi-simples complexes*. Talk at the Colloque d'algèbre supérieure, Brussels, December 1956; proceedings published in 1957.
-- Soulé, Christophe. *Les variétés sur le corps à un élément*. 2004.
-- Connes, Alain, and Caterina Consani. *Schemes over F₁ and Zeta Functions*. 2010.
-- Lorscheid, Oliver. *The Geometry of Blueprints. Part I: Algebraic Background and Scheme Theory*. arXiv:1103.1745. Revised January 2012. Particularly Sections 1.5 and 1.10.
-- Lorscheid, Oliver. *A Blueprinted View on F₁-Geometry*. arXiv:1301.0083.
-- Baker, Matthew, and Nathan Bowler. *Matroids over Partial Hyperstructures*. arXiv:1709.09707.
-- Lorscheid, Oliver. *F₁ for Everyone*. 2018 preprint.
-
-## Acknowledgments
-
+- Tits, Jacques. Sur les analogues algébriques des groupes semi-simples complexes. Talk at the Colloque d'algèbre supérieure, Brussels, December 1956; proceedings published in 1957.
+- Soulé, Christophe. Les variétés sur le corps à un élément. 2004.
+- Connes, Alain, and Caterina Consani. Schemes over F₁ and Zeta Functions. 2010.
+- Lorscheid, Oliver. The Geometry of Blueprints. Part I: Algebraic Background and Scheme Theory. arXiv:1103.1745. Revised January 2012. Particularly Sections 1.5 and 1.10 (arXiv v2, January 5, 2012; Section 1.10, p. 18).
+- Lorscheid, Oliver. A Blueprinted View on F₁-Geometry. arXiv:1301.0083.
+- Baker, Matthew, and Nathan Bowler. Matroids over Partial Hyperstructures. arXiv:1709.09707.
+- Lorscheid, Oliver. F₁ for Everyone. 2018 preprint.
+Acknowledgments
 The investigations presented here have benefited from extended collaborative and adversarial inquiry with artificial intelligence systems, particularly ChatGPT and Claude.
 
 These collaborations have assisted in identifying mathematical correspondences, developing conditional arguments, constructing countermodels, recovering earlier findings and distinguishing established consequences from unresolved foundational questions.
